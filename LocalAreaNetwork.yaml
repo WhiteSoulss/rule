@@ -49,4 +49,4 @@ payload:
   - IP-CIDR,179.253.237.110/32,no-resolve
   - IP-CIDR,154.36.170.154/32,no-resolve
   - DOMAIN-SUFFIX,xns.one
-  - DOMAIN-SUFFIX,novaxns.one
+
